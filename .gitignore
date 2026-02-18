@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code worktrees
+.claude/
+
+# Source documents (originals kept locally)
+CV/*.docx
+talks/
+abstracts/
+
+# Editor files
+*.swp
+*~
